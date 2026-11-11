@@ -71,11 +71,17 @@
             </joint>
 
         </xacro:if>
-        <link name="${tf_prefix}grasping_frame"/>
-        <joint name="${tf_prefix}grasping_frame_joint" type="fixed">
-            <parent link="${tf_prefix}onrobot_base_link"/>
-            <child link="${tf_prefix}grasping_frame"/>
-            <origin xyz="0 0 0.144" rpy="0 0 0"/>
+        <link name="${tf_prefix}pregrasp_frame"/>
+        <joint name="${tf_prefix}pregrasp_frame_joint" type="fixed">
+            <parent link="${tf_prefix}gripper_tcp"/>
+            <child link="${tf_prefix}pregrasp_frame"/>
+            <origin xyz="0 0 0" rpy="0 ${-pi/2} 0"/>
+        </joint>
+        <link name="${tf_prefix}grasp_frame"/>
+        <joint name="${tf_prefix}grasp_frame_joint" type="fixed">
+            <parent link="${tf_prefix}pregrasp_frame"/>
+            <child link="${tf_prefix}grasp_frame"/>
+            <origin xyz="-0.07 0 0" rpy="0 0 0"/>
         </joint>
     </xacro:macro>
 </robot>
