@@ -1,8 +1,8 @@
 repositories:
   onrobot_driver:
     type: git
-    url: https://github.com/tonydle/OnRobot_ROS2_Driver.git
-    version: main
+    url: https://github.com/tecsizsv/OnRobot_ROS2_Driver.git
+    version: bme-5g-dev
   onrobot_description:
     type: git
     url: https://github.com/tecsizsv/OnRobot_ROS2_Description.git
